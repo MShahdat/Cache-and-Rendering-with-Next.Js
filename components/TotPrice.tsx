@@ -3,7 +3,7 @@ import { getData } from '@/lib/getData';
 
 
 const TotPrice = async () => {
-    const products = await getData('http://localhost:8000/products', 'page', {
+    const products = await getData('http://localhost:8000/products', 'TotPrice Component', {
       cache: 'force-cache',
     })
   

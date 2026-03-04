@@ -6,16 +6,19 @@ import TotPrice from '@/components/TotPrice';
 
 export async function generateMetadata() {
 
-  const data = await getData('http://localhost:8000/products', 'generateMetadata()', {
+  const data = await getData('http://localhost:5000/products', 'generateMetadata()', {
   })
+
+  // return {
+  //   title: data.reduce((title, product) => title + (title && ', ') + product?.title, ''),
+  //   description: 'Apple iPhone 16 products',
+  // }
 
 }
 
 const page = async () => {
 
-  const products = await getData('http://localhost:8000/products', 'page', {
-    cache: 'force-cache',
-  })
+  const products = await getData('http://localhost:5000/products', 'page')
 
   // console.log(products)
 

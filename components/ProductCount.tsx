@@ -3,7 +3,7 @@ import React from 'react';
 
 const ProductCount = async () => {
 
-  const products = await getData('http://localhost:8000/products', 'page', {
+  const products = await getData('http://localhost:8000/products', 'ProductCount Component', {
     cache: 'force-cache',
   })
 
